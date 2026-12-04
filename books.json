@@ -1,25 +1,26 @@
 { "books": [
 {
   "genre": "all",
-  "date": "2026-12-02",
-  "title": "The Man from the Clouds",
-  "author": "J. Storer Clouston",
-  "summary": "During the First World War, a naval officer stranded on a Scottish island suspects it harbors enemy spies.",
-  "coverUrl": "https://standardebooks.org/ebooks/j-storer-clouston/the-man-from-the-clouds/downloads/cover.jpg",
-  "entryUrl": "https://standardebooks.org/ebooks/j-storer-clouston/the-man-from-the-clouds",
+  "date": "2026-12-04",
+  "title": "The Wyvern Mystery",
+  "author": "J. Sheridan Le Fanu",
+  "summary": "A young orphan marries a man with a secret that threatens to ruin both of them.",
+  "coverUrl": "https://standardebooks.org/ebooks/j-sheridan-le-fanu/the-wyvern-mystery/downloads/cover.jpg",
+  "entryUrl": "https://standardebooks.org/ebooks/j-sheridan-le-fanu/the-wyvern-mystery",
   "subjects": [
-    "fiction"
+    "fiction",
+    "mystery"
   ]
 }
 ,
 {
   "genre": "adventure",
-  "date": "2026-12-02",
-  "title": "The Melody of Death",
+  "date": "2026-12-04",
+  "title": "The Avenger",
   "author": "Edgar Wallace",
-  "summary": "A recently disinherited man-about-town devises a scheme to provide for his newly wedded wife.",
-  "coverUrl": "https://standardebooks.org/ebooks/edgar-wallace/the-melody-of-death/downloads/cover.jpg",
-  "entryUrl": "https://standardebooks.org/ebooks/edgar-wallace/the-melody-of-death",
+  "summary": "When a severed head is discovered, a detective from the Foreign Office is asked to investigate.",
+  "coverUrl": "https://standardebooks.org/ebooks/edgar-wallace/the-avenger/downloads/cover.jpg",
+  "entryUrl": "https://standardebooks.org/ebooks/edgar-wallace/the-avenger",
   "subjects": [
     "adventure",
     "fiction"
@@ -28,69 +29,70 @@
 ,
 {
   "genre": "autobiography",
-  "date": "2026-12-02",
-  "title": "Pointed Roofs",
-  "author": "Dorothy M. Richardson",
-  "summary": "Seventeen-year-old Miriam Henderson is sent to Germany to teach English at a finishing school in Hanover.",
-  "coverUrl": "https://standardebooks.org/ebooks/dorothy-m-richardson/pointed-roofs/downloads/cover.jpg",
-  "entryUrl": "https://standardebooks.org/ebooks/dorothy-m-richardson/pointed-roofs",
+  "date": "2026-12-04",
+  "title": "Running a Thousand Miles for Freedom",
+  "author": "William Craft",
+  "summary": "The authors escape from slavery by posing as a slaveowner and his slave.",
+  "coverUrl": "https://standardebooks.org/ebooks/william-craft_ellen-craft/running-a-thousand-miles-for-freedom/downloads/cover.jpg",
+  "entryUrl": "https://standardebooks.org/ebooks/william-craft_ellen-craft/running-a-thousand-miles-for-freedom",
   "subjects": [
+    "adventure",
     "autobiography",
-    "fiction"
+    "memoir",
+    "nonfiction"
   ]
 }
 ,
 {
   "genre": "biography",
-  "date": "2026-12-02",
-  "title": "Tombstone",
-  "author": "Walter Noble Burns",
-  "summary": "An embellished retelling of the town of Tombstone, Arizona, during its heyday in the late 19th century, featuring famous heroes and outlaws of the American Old West.",
-  "coverUrl": "https://standardebooks.org/ebooks/walter-noble-burns/tombstone/downloads/cover.jpg",
-  "entryUrl": "https://standardebooks.org/ebooks/walter-noble-burns/tombstone",
+  "date": "2026-12-04",
+  "title": "Eminent Victorians",
+  "author": "Lytton Strachey",
+  "summary": "Four witty and biting biographies of Victorians that take aim at the moral superiority of their subject’s time.",
+  "coverUrl": "https://standardebooks.org/ebooks/lytton-strachey/eminent-victorians/downloads/cover.jpg",
+  "entryUrl": "https://standardebooks.org/ebooks/lytton-strachey/eminent-victorians",
   "subjects": [
     "biography",
-    "fiction"
+    "nonfiction"
   ]
 }
 ,
 {
   "genre": "childrens",
-  "date": "2026-12-02",
-  "title": "Alice’s Adventures in Wonderland",
-  "author": "Lewis Carroll",
-  "summary": "A young girl follows a white rabbit into a strange land of poetry, humor, and whimsy.",
-  "coverUrl": "https://standardebooks.org/ebooks/lewis-carroll/alices-adventures-in-wonderland/john-tenniel/downloads/cover.jpg",
-  "entryUrl": "https://standardebooks.org/ebooks/lewis-carroll/alices-adventures-in-wonderland/john-tenniel",
+  "date": "2026-12-04",
+  "title": "The Princess and Curdie",
+  "author": "George MacDonald",
+  "summary": "A young miner accepts a mysterious commission that will test his faithfulness and restore justice to a faltering kingdom.",
+  "coverUrl": "https://standardebooks.org/ebooks/george-macdonald/the-princess-and-curdie/downloads/cover.jpg",
+  "entryUrl": "https://standardebooks.org/ebooks/george-macdonald/the-princess-and-curdie",
   "subjects": [
     "childrens",
-    "fiction"
+    "fantasy"
   ]
 }
 ,
 {
   "genre": "comedy",
-  "date": "2026-12-02",
-  "title": "Nonsense Books",
-  "author": "Edward Lear",
-  "summary": "A collection of literary nonsense in the forms of limericks, songs, and short stories.",
-  "coverUrl": "https://standardebooks.org/ebooks/edward-lear/nonsense-books/downloads/cover.jpg",
-  "entryUrl": "https://standardebooks.org/ebooks/edward-lear/nonsense-books",
+  "date": "2026-12-04",
+  "title": "Something New",
+  "author": "P. G. Wodehouse",
+  "summary": "Two young writers experience romance and adventure in Lord Emsworth’s Blandings Castle.",
+  "coverUrl": "https://standardebooks.org/ebooks/p-g-wodehouse/something-new/downloads/cover.jpg",
+  "entryUrl": "https://standardebooks.org/ebooks/p-g-wodehouse/something-new",
   "subjects": [
     "comedy",
-    "poetry",
-    "shorts"
+    "fiction"
   ]
 }
 ,
 {
   "genre": "drama",
-  "date": "2026-12-02",
-  "title": "Measure for Measure",
+  "date": "2026-12-04",
+  "title": "King John",
   "author": "William Shakespeare",
-  "summary": "A duke pretends to leave Vienna so that he can observe his deputy’s management during his supposed absence.",
-  "coverUrl": "https://standardebooks.org/ebooks/william-shakespeare/measure-for-measure/downloads/cover.jpg",
-  "entryUrl": "https://standardebooks.org/ebooks/william-shakespeare/measure-for-measure",
+  "summary": "King John is commanded to hand over his throne to Arthur of Bretagne or face war with the French.",
+  "coverUrl": "https://standardebooks.org/ebooks/william-shakespeare/king-john/downloads/cover.jpg",
+  "entryUrl": "https://standardebooks.org/ebooks/william-shakespeare/king-john",
   "subjects": [
     "drama"
   ]
@@ -98,27 +100,25 @@
 ,
 {
   "genre": "fantasy",
-  "date": "2026-12-02",
-  "title": "A Fighting Man of Mars",
-  "author": "Edgar Rice Burroughs",
-  "summary": "A courageous warrior of Barsoom seeks to rescue the woman he loves from savage creatures and malevolent tyrants.",
-  "coverUrl": "https://standardebooks.org/ebooks/edgar-rice-burroughs/a-fighting-man-of-mars/downloads/cover.jpg",
-  "entryUrl": "https://standardebooks.org/ebooks/edgar-rice-burroughs/a-fighting-man-of-mars",
+  "date": "2026-12-04",
+  "title": "The Well at the World’s End",
+  "author": "William Morris",
+  "summary": "A king’s son embarks on an adventure to find a legendary well that grants long life.",
+  "coverUrl": "https://standardebooks.org/ebooks/william-morris/the-well-at-the-worlds-end/downloads/cover.jpg",
+  "entryUrl": "https://standardebooks.org/ebooks/william-morris/the-well-at-the-worlds-end",
   "subjects": [
-    "adventure",
-    "fantasy",
-    "science_fiction"
+    "fantasy"
   ]
 }
 ,
 {
   "genre": "fiction",
-  "date": "2026-12-02",
-  "title": "Veiled Women",
+  "date": "2026-12-04",
+  "title": "Saïd the Fisherman",
   "author": "Marmaduke Pickthall",
-  "summary": "An English woman joins a harem in Ottoman Egypt.",
-  "coverUrl": "https://standardebooks.org/ebooks/marmaduke-pickthall/veiled-women/downloads/cover.jpg",
-  "entryUrl": "https://standardebooks.org/ebooks/marmaduke-pickthall/veiled-women",
+  "summary": "A Syrian Arab’s fortunes rise and fall as he wanders away from his home by the sea.",
+  "coverUrl": "https://standardebooks.org/ebooks/marmaduke-pickthall/said-the-fisherman/downloads/cover.jpg",
+  "entryUrl": "https://standardebooks.org/ebooks/marmaduke-pickthall/said-the-fisherman",
   "subjects": [
     "fiction"
   ]
@@ -126,25 +126,26 @@
 ,
 {
   "genre": "horror",
-  "date": "2026-12-02",
-  "title": "The Vampire",
-  "author": "John William Polidori",
-  "summary": "A London gentleman goes on an ill-fated trip with a mysterious and sinister newcomer.",
-  "coverUrl": "https://standardebooks.org/ebooks/john-william-polidori/the-vampire/downloads/cover.jpg",
-  "entryUrl": "https://standardebooks.org/ebooks/john-william-polidori/the-vampire",
+  "date": "2026-12-04",
+  "title": "Short Fiction",
+  "author": "H. P. Lovecraft",
+  "summary": "The complete U.S. public domain short fiction of horror legend H. P. Lovecraft.",
+  "coverUrl": "https://standardebooks.org/ebooks/h-p-lovecraft/short-fiction/downloads/cover.jpg",
+  "entryUrl": "https://standardebooks.org/ebooks/h-p-lovecraft/short-fiction",
   "subjects": [
-    "horror"
+    "horror",
+    "shorts"
   ]
 }
 ,
 {
   "genre": "memoir",
-  "date": "2026-12-02",
-  "title": "Twelve Years a Slave",
-  "author": "Solomon Northup",
-  "summary": "The account of a free black man kidnapped in 1841 and sold into slavery, from which it took twelve years to free himself.",
-  "coverUrl": "https://standardebooks.org/ebooks/solomon-northup/twelve-years-a-slave/downloads/cover.jpg",
-  "entryUrl": "https://standardebooks.org/ebooks/solomon-northup/twelve-years-a-slave",
+  "date": "2026-12-04",
+  "title": "My Life in China and America",
+  "author": "Yung Wing",
+  "summary": "A Chinese-American graduate of Yale recounts his experiences as a student and civil servant.",
+  "coverUrl": "https://standardebooks.org/ebooks/yung-wing/my-life-in-china-and-america/downloads/cover.jpg",
+  "entryUrl": "https://standardebooks.org/ebooks/yung-wing/my-life-in-china-and-america",
   "subjects": [
     "memoir",
     "nonfiction"
@@ -153,26 +154,27 @@
 ,
 {
   "genre": "mystery",
-  "date": "2026-12-02",
-  "title": "The Ponson Case",
-  "author": "Freeman Wills Crofts",
-  "summary": "The death of a wealthy industrialist initially seems like an accident, but soon sparks a murder inquiry.",
-  "coverUrl": "https://standardebooks.org/ebooks/freeman-wills-crofts/the-ponson-case/downloads/cover.jpg",
-  "entryUrl": "https://standardebooks.org/ebooks/freeman-wills-crofts/the-ponson-case",
+  "date": "2026-12-04",
+  "title": "Lord Peter Views the Body",
+  "author": "Dorothy L. Sayers",
+  "summary": "A collection of short stories in which an aristocratic amateur detective solves a variety of crimes.",
+  "coverUrl": "https://standardebooks.org/ebooks/dorothy-l-sayers/lord-peter-views-the-body/downloads/cover.jpg",
+  "entryUrl": "https://standardebooks.org/ebooks/dorothy-l-sayers/lord-peter-views-the-body",
   "subjects": [
     "fiction",
-    "mystery"
+    "mystery",
+    "shorts"
   ]
 }
 ,
 {
   "genre": "nonfiction",
-  "date": "2026-12-02",
-  "title": "In Darkest London",
-  "author": "Ada Elizabeth Chesterton",
-  "summary": "A social campaigner describes her experiences living on the streets of 1920s London.",
-  "coverUrl": "https://standardebooks.org/ebooks/ada-elizabeth-chesterton/in-darkest-london/downloads/cover.jpg",
-  "entryUrl": "https://standardebooks.org/ebooks/ada-elizabeth-chesterton/in-darkest-london",
+  "date": "2026-12-04",
+  "title": "The Journal of a Disappointed Man",
+  "author": "W. N. P. Barbellion",
+  "summary": "A young naturalist with multiple sclerosis describes his life and love of nature.",
+  "coverUrl": "https://standardebooks.org/ebooks/w-n-p-barbellion/the-journal-of-a-disappointed-man/downloads/cover.jpg",
+  "entryUrl": "https://standardebooks.org/ebooks/w-n-p-barbellion/the-journal-of-a-disappointed-man",
   "subjects": [
     "nonfiction"
   ]
@@ -180,53 +182,54 @@
 ,
 {
   "genre": "philosophy",
-  "date": "2026-12-02",
-  "title": "Reflections on the Revolution in France",
-  "author": "Edmund Burke",
-  "summary": "The conservative political theorist Edmund Burke critiques the political program of the French Revolution.",
-  "coverUrl": "https://standardebooks.org/ebooks/edmund-burke/reflections-on-the-revolution-in-france/downloads/cover.jpg",
-  "entryUrl": "https://standardebooks.org/ebooks/edmund-burke/reflections-on-the-revolution-in-france",
+  "date": "2026-12-04",
+  "title": "Analects",
+  "author": "Confucius",
+  "summary": "The paradigmatic Chinese sage expounds on leading an ethical and fulfilled life.",
+  "coverUrl": "https://standardebooks.org/ebooks/confucius/analects/james-legge/downloads/cover.jpg",
+  "entryUrl": "https://standardebooks.org/ebooks/confucius/analects/james-legge",
   "subjects": [
-    "nonfiction",
     "philosophy"
   ]
 }
 ,
 {
   "genre": "poetry",
-  "date": "2026-12-02",
-  "title": "Leaves of Grass",
-  "author": "Walt Whitman",
-  "summary": "The definitive collection of Walt Whitman’s poetry.",
-  "coverUrl": "https://standardebooks.org/ebooks/walt-whitman/leaves-of-grass/downloads/cover.jpg",
-  "entryUrl": "https://standardebooks.org/ebooks/walt-whitman/leaves-of-grass",
+  "date": "2026-12-04",
+  "title": "Verses on Various Occasions",
+  "author": "John Henry Newman",
+  "summary": "A collection of poems by John Henry Newman.",
+  "coverUrl": "https://standardebooks.org/ebooks/john-henry-newman/verses-on-various-occasions/downloads/cover.jpg",
+  "entryUrl": "https://standardebooks.org/ebooks/john-henry-newman/verses-on-various-occasions",
   "subjects": [
-    "poetry"
+    "poetry",
+    "spirituality"
   ]
 }
 ,
 {
   "genre": "satire",
-  "date": "2026-12-02",
-  "title": "Looking Backward",
-  "author": "Edward Bellamy",
-  "summary": "A man falls asleep in 1887 and wakes up over a century later in a socialist utopia.",
-  "coverUrl": "https://standardebooks.org/ebooks/edward-bellamy/looking-backward/downloads/cover.jpg",
-  "entryUrl": "https://standardebooks.org/ebooks/edward-bellamy/looking-backward",
+  "date": "2026-12-04",
+  "title": "The Birds",
+  "author": "Aristophanes",
+  "summary": "Two Athenians persuade the birds to build them a new city in the sky.",
+  "coverUrl": "https://standardebooks.org/ebooks/aristophanes/the-birds/the-athenian-society/downloads/cover.jpg",
+  "entryUrl": "https://standardebooks.org/ebooks/aristophanes/the-birds/the-athenian-society",
   "subjects": [
-    "satire",
-    "science_fiction"
+    "comedy",
+    "drama",
+    "satire"
   ]
 }
 ,
 {
   "genre": "science_fiction",
-  "date": "2026-12-02",
-  "title": "The War of the Worlds",
-  "author": "H. G. Wells",
-  "summary": "The first-person narrative of the Martian invasion of 19th-century Earth.",
-  "coverUrl": "https://standardebooks.org/ebooks/h-g-wells/the-war-of-the-worlds/downloads/cover.jpg",
-  "entryUrl": "https://standardebooks.org/ebooks/h-g-wells/the-war-of-the-worlds",
+  "date": "2026-12-04",
+  "title": "The Mummy!",
+  "author": "Jane C. Loudon",
+  "summary": "An ancient Egyptian mummy is resurrected in the twenty-second century.",
+  "coverUrl": "https://standardebooks.org/ebooks/jane-c-loudon/the-mummy/downloads/cover.jpg",
+  "entryUrl": "https://standardebooks.org/ebooks/jane-c-loudon/the-mummy",
   "subjects": [
     "science_fiction"
   ]
@@ -234,44 +237,43 @@
 ,
 {
   "genre": "shorts",
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "title": "Short Fiction",
-  "author": "H. Beam Piper",
-  "summary": "A collection of science fiction stories by H. Beam Piper ordered by date of publication.",
-  "coverUrl": "https://standardebooks.org/ebooks/h-beam-piper/short-fiction/downloads/cover.jpg",
-  "entryUrl": "https://standardebooks.org/ebooks/h-beam-piper/short-fiction",
+  "author": "Fyodor Sologub",
+  "summary": "A collection of Fyodor Sologub’s translated short stories, ordered by date of the publication of their translation.",
+  "coverUrl": "https://standardebooks.org/ebooks/fyodor-sologub/short-fiction/various-translators/downloads/cover.jpg",
+  "entryUrl": "https://standardebooks.org/ebooks/fyodor-sologub/short-fiction/various-translators",
   "subjects": [
-    "science_fiction",
+    "fiction",
     "shorts"
   ]
 }
 ,
 {
   "genre": "spirituality",
-  "date": "2026-12-02",
-  "title": "Mary Olivier: A Life",
-  "author": "May Sinclair",
-  "summary": "A gifted young woman born into a strict upper middle class Victorian family struggles for decades to balance duty to her controlling mother with a driving need to learn and to create her art.",
-  "coverUrl": "https://standardebooks.org/ebooks/may-sinclair/mary-olivier-a-life/downloads/cover.jpg",
-  "entryUrl": "https://standardebooks.org/ebooks/may-sinclair/mary-olivier-a-life",
+  "date": "2026-12-04",
+  "title": "The Art of Illustration",
+  "author": "C. H. Spurgeon",
+  "summary": "Baptist preacher C. H. Spurgeon teaches how to use illustrations and examples for effective preaching.",
+  "coverUrl": "https://standardebooks.org/ebooks/c-h-spurgeon/the-art-of-illustration/downloads/cover.jpg",
+  "entryUrl": "https://standardebooks.org/ebooks/c-h-spurgeon/the-art-of-illustration",
   "subjects": [
-    "fiction",
-    "philosophy",
+    "nonfiction",
     "spirituality"
   ]
 }
 ,
 {
   "genre": "travel",
-  "date": "2026-12-02",
-  "title": "The Giant Raft",
-  "author": "Jules Verne",
-  "summary": "A former slave trader with an encrypted note schemes about its meaning, while a man with a secret past travels with his family down the Amazon in a giant raft to attend his daughter’s wedding.",
-  "coverUrl": "https://standardebooks.org/ebooks/jules-verne/the-giant-raft/w-j-gordon/downloads/cover.jpg",
-  "entryUrl": "https://standardebooks.org/ebooks/jules-verne/the-giant-raft/w-j-gordon",
+  "date": "2026-12-04",
+  "title": "Essays",
+  "author": "Henry David Thoreau",
+  "summary": "A collection of Henry David Thoreau’s essays.",
+  "coverUrl": "https://standardebooks.org/ebooks/henry-david-thoreau/essays/downloads/cover.jpg",
+  "entryUrl": "https://standardebooks.org/ebooks/henry-david-thoreau/essays",
   "subjects": [
-    "adventure",
-    "fiction",
+    "memoir",
+    "nonfiction",
     "travel"
   ]
 }
