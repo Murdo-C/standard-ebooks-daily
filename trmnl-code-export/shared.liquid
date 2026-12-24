@@ -1,19 +1,50 @@
-{% assign now = 'now' | date: '%s' | plus: 0 %}
-{% assign schedule = trmnl.plugin_settings.custom_fields_values.schedule | downcase %}
-{% assign filtered_data = data | where: "Calendar", schedule %}
+{% comment %}
+Recipe: Daily Standard Ebooks 
+(one-per-day pick from user-selected genres)
+{% endcomment %}
 
-{% assign next_pickup = '' %}
-{% assign preview = '' %}
-{% assign preview_count = 0 %}
+{%- assign raw_subjects = trmnl.plugin_settings.custom_fields_values.subjects -%}
+{%- assign picks_lower = "" -%}
+{%- for subject in raw_subjects -%}
+  {%- assign subject_lower = subject | downcase | strip -%}
+  {%- assign picks_lower = picks_lower | append: subject_lower | append: "," -%}
+{%- endfor -%}
+{%- assign picks_lower = picks_lower | split: "," | compact -%}
 
-{% for entry in filtered_data %}
-{% assign week_start = entry.WeekStarting | date: '%s' | plus: 0 %}
-{% if week_start >= now %}
-{% if next_pickup == '' %}
-{% assign next_pickup = entry %}
-{% elsif preview_count < 2 %}
-  {% assign preview = preview | append: entry.WeekStarting | append: '||' | append: entry.GreenBin | append: '||' | append: entry.Garbage | append: '||' | append: entry.Recycling | append: '||' | append: entry.YardWaste | append: '~~' %}
-  {% assign preview_count = preview_count | plus: 1 %}
+{% assign book = null %}
+
+{% if picks_lower.size == 0 or picks_lower contains "all" %}
+  {% assign pool = books | where: "genre", "all" %}
+  {% assign pool_size = pool.size %}
+  {% if pool_size > 0 %}
+    {% assign day_of_year = books.first.date | default: "now" | date: "%j" | plus: 0 %}
+    {% assign idx = day_of_year | modulo: pool_size %}
+    {% assign book = pool[idx] %}
+    {% unless book %}
+      {% assign book = pool[0] %}
+    {% endunless %}
   {% endif %}
-  {% endif %}
+{% else %}
+  {% assign pool_indices = "" %}
+  {% for book_item in books %}
+    {% assign genre_lc = book_item.genre | downcase | strip %}
+    {% if picks_lower contains genre_lc %}
+      {% assign pool_indices = pool_indices | append: forloop.index0 | append: "," %}
+    {% endif %}
   {% endfor %}
+  {% assign pool_indices = pool_indices | split: "," | compact %}
+  {% assign pool_size = pool_indices.size %}
+  {% if pool_size > 0 %}
+    {% assign day_of_year = books.first.date | default: "now" | date: "%j" | plus: 0 %}
+    {% assign idx = day_of_year | modulo: pool_size %}
+    {% assign book_idx = pool_indices[idx] | plus: 0 %}
+    {% assign counter = 0 %}
+    {% for book_item in books %}
+      {% if counter == book_idx %}
+        {% assign book = book_item %}
+        {% break %}
+      {% endif %}
+      {% assign counter = counter | plus: 1 %}
+    {% endfor %}
+  {% endif %}
+{% endif %}

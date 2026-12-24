@@ -1,60 +1,45 @@
-# Daily Standard Ebooks JSON
+# Daily Standard Ebooks JSON (Timeless Texts for TRMNL)
 
-Each day, this repo publishes a curated public-domain ebook—randomly selected from [Standard Ebooks](https://standardebooks.org)—in a minimal JSON format for use in TRMNL or other projects.
+> **Archived (Dec 2026):** This plugin is retired and the daily GitHub Action is disabled. The code, TRMNL plugin templates (`trmnl-code-export/`), and the final `books.json` snapshot are kept here for reference. Read the original write-up at [murdo.xyz/trmnl-books](https://murdo.xyz/trmnl-books).
+
+![Timeless Texts on TRMNL](screenshot.jpg)
 
 ## About
 
-This API powers the *Timeless Texts* plugin for [TRMNL](https://usetrmnl.com), a minimal e-ink platform. It was originally built for a TRMNL hackathon during my parental leave. Standard Ebooks’ craft and consistency made them the perfect foundation to build on.
+This repo powered *Timeless Texts*, a [TRMNL](https://usetrmnl.com) e-ink plugin that showed one curated public-domain ebook per day from [Standard Ebooks](https://standardebooks.org), with genre filtering and a QR code to open the book directly.
 
-The goal was to deliver a timeless book discovery experience—free, beautifully formatted, and genre-personalized. To achieve this without exposing the full OPDS feed, the plugin uses a lightweight API hosted here, which runs daily via GitHub Actions.
+Built for the TRMNL book reader hackathon. To avoid exposing Standard Ebooks' Patrons Circle OPDS feed directly, a nightly GitHub Action selected 20 books (one from the full catalog plus one per subject) and published a small `books.json` file polled by the plugin.
 
-## Features
+## What is in this repo
 
-- **20 daily picks**: One randomly selected book from the entire Standard Ebooks catalog, plus one from each of the 19 subject genres.
-- **Minimal JSON output**: Optimized for front-end rendering with only the most relevant fields.
-- **Genre personalization**: Books can be filtered by subject using simple front-end logic.
-- **Open source & extendable**: Use this API as-is, fork it, or build on it for your own reading tools.
+- `.github/workflows/daily-subjects.yml`: Nightly GitHub Action that fetched Standard Ebooks' OPDS feed with `OPDS_KEY` (Patrons Circle email), picked one book per genre with `xmlstarlet` and `jq`, and updated `books.json`.
+- `trmnl-code-export/`: Full TRMNL plugin export (`settings.yml`, `shared.liquid`, `full.liquid`, `half_horizontal.liquid`, `half_vertical.liquid`, `quadrant.liquid`).
+- `books.json`: Final working 20-book snapshot (2026-12-19) preserved as a schema example.
 
-## today.json schema
-
-Each day at 00:05 UTC, a GitHub Action fetches one random book from the full catalog and one from each genre. The result is a [books JSON](https://github.com/Murdo-C/standard-ebooks-daily/blob/main/books.json) file with this structure:
+## `books.json` schema
 
 ```json
 {
-  "date": "YYYY-MM-DD",
-  "title": "Book Title",
-  "author": "Author Name",
-  "summary": "Plain-text summary of the book.",
-  "coverUrl": "Full-resolution cover image",
-  "entryUrl": "Canonical ebook page (ideal for QR codes)",
-  "subjects": ["Subject 1", "Subject 2"]
+  "books": [
+    {
+      "genre": "all",
+      "date": "YYYY-MM-DD",
+      "title": "Book Title",
+      "author": "Author Name",
+      "summary": "Plain-text summary of the book.",
+      "coverUrl": "Full-resolution cover image URL",
+      "entryUrl": "Canonical Standard Ebooks URL (used for QR codes)",
+      "subjects": ["subject_1", "subject_2"]
+    }
+  ]
 }
 ```
 
-## How it works
+## Notes if you fork this
 
-Every night, GitHub Actions:
-
-1. Downloads the full OPDS feed (Atom XML) from Standard Ebooks.  
-2. Extracts all `<entry>` elements.  
-3. Randomly selects:  
-   3.1. One book from the full catalog  
-   3.2. One book from each of the 19 genre categories  
-4. Parses key fields via `xmlstarlet` and `jq`  
-5. Outputs a clean `books.json` 
-6. Commits and pushes if changes are detected  
-
-Built with:
-- Languages: Bash, XMLStarlet, jq, Liquid, JavaScript, Tailwind-style CSS
-- Deployment: GitHub Actions
-- Feeds: Standard Ebooks OPDS
+- Standard Ebooks' full OPDS feed (`/feeds/opds/all`) requires an active [Patrons Circle](https://standardebooks.org/donate) email in the `OPDS_KEY` repository secret.
+- Standard Ebooks blocks cross-site image hotlinking (`Sec-Fetch-Site: cross-site`), so if you revive this for TRMNL you will want the workflow to mirror the chosen daily cover images instead of hotlinking `standardebooks.org` directly.
 
 ## Credits
 
-Built by Murdo Connochie. Special thanks to the TRMNL team and Standard Ebooks for making great tools and great books.
-
-Fork it. Use the API. And if you build something cool, I’d love to see it.
-
----
-
-Let me know if you want a version tailored specifically for `books.json` vs `today.json` or if you'd like to embed the GitHub Actions YAML logic inline.
+Built by [Murdo Connochie](https://murdo.xyz). Thanks to Standard Ebooks and TRMNL.
